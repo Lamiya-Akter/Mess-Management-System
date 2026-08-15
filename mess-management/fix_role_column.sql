@@ -1,0 +1,3 @@
+ALTER TABLE Role ADD COLUMN Role_name VARCHAR(100);
+UPDATE Role SET Role_name = name WHERE name IS NOT NULL;
+ALTER TABLE Role DROP COLUMN name;
